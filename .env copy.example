@@ -1,0 +1,17 @@
+# ==============================================================
+# Configuração do Agente de Estoque (A2A Server)
+# ==============================================================
+
+# Chave de API do Google (Gemini) — obrigatória
+# Obtenha em: https://aistudio.google.com/apikey
+GOOGLE_API_KEY=your_google_api_key_here
+
+# URL do MCP Server rodando em HTTP (endpoint SSE)
+# O MCP server deve estar rodando: python docs/mcp/server.py http 8001
+MCP_SERVER_URL=http://localhost:8001/sse
+
+# Porta do servidor A2A (padrão: 8002)
+A2A_PORT=8002
+
+# Host do servidor A2A (padrão: 0.0.0.0)
+A2A_HOST=0.0.0.0
